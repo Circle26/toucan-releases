@@ -6,6 +6,53 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Toucan</title>
         <item>
+            <title>1.0.31</title>
+            <pubDate>Thu, 03 Dec 2026 22:12:58 +0000</pubDate>
+            <sparkle:version>632</sparkle:version>
+            <sparkle:shortVersionString>1.0.31</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Toucan 1.0.31</h2>
+<p>Update every Mac to this version before an admin switches on Check tokenised copies.</p>
+<ul>
+<li>Toucan can now ask Apple’s on-device model to read each tokenised copy as Claude would, looking for a name Toucan missed, such as a nickname or someone new. Check tokenised copies is in Settings › Names, and starts Off. With Gate, each copy is read before it’s written, and a file that may still hold a name isn’t written to Tokenised until someone checks it. With Monitor, copies are written as before and read straight after, and one that may still hold a name is kept from Claude and Cloudflare until it’s checked. A Mac without Apple Intelligence checks with Toucan’s own rules, for initials and addresses only, and Settings says so.</li>
+<li>Check… shows each possible name with the words around it in the tokenised copy, to add to Replace, Keep or Global Keep before tokenising. Checking a copy Monitor kept back replaces it in Tokenised. If the model couldn’t read part of a file, Tokenise Anyway… is there for once you’ve read it yourself. Check Existing Copies…, in the Tokenised folder’s ⋯ menu, reads the copies already there.</li>
+<li>In the Stream, a file the check holds has a warning sign and a Gate alert (orange) or Monitor alert (red) label, with Check…. The Copy checks filter lists every check, with how many copies were checked and how many alerts there were in the last 30 days.</li>
+<li>Activity is now Stream, on each client’s own page straight under Overview. It lists everything that comes in for the client, newest first: files tokenised, emails fetched, recordings and changes to Dictionary. What needs you has an orange edge and its own button, such as Check…. The filters above the list show one kind at a time, and Needs you shows only what needs you.</li>
+<li>To Do now lives in Stream. Overview says how many things need you, with Show in Stream, and To Do in the menu opens the client’s Stream on Needs you. The same number shows beside Stream in the sidebar, on Overview, in the client picker and under To Do in the menu.</li>
+<li>Stream’s Global tab shows changes for the whole firm, such as Global Keep, column rules and the team’s settings, with a burst of changes to one setting as one item. Show opens the page it belongs to. A Mac behind the team, or Claude’s extension to install again, now waits there.</li>
+<li>Stream’s Full log tab is what Activity’s Details showed: everything Toucan has recorded, with counts and file names only, never edited or deleted. Before your first client it’s under About › Full Log…. Stream works while Toucan is locked, as Activity did.</li>
+<li>⌘F jumps to the search on Dictionary, Recordings and Stream, each at the top of the window.</li>
+<li>The client picker at the top of the sidebar opens a standard menu: each client with the number of things that need you, then New Client… and Archived. Point at a client to see its code.</li>
+<li>Structure now holds only the map, always open. Dictionary is a new page listing every name Toucan replaces or keeps, A to Z, with its aliases, type and token; Show on Map opens Structure on that name. The map’s lanes are chosen from a Lanes menu, which says Check beside a lane with something to do.</li>
+<li>When you change a client’s lists, Tokenised copies that still hold a name now in Replace, or an old token, are made again from their originals, in place. The Tokenised row says Updating while it runs. A copy that was edited, or whose original has left Originals, is left as it was and listed in the client’s Stream under Needs you.</li>
+<li>Emails tokenised before 1.0.30 are made again once, with their From, To and Cc lines checked. Any that now name someone Toucan doesn’t know keep their old copy in Tokenised for now and are held for checking.</li>
+<li>Names spelled out letter by letter, such as E-X-A-M-P-L-E or J. A. N. E., are now replaced with that name’s token. A spelled-out name Toucan doesn’t know, of four letters or more, holds the file for checking as Spelled out.</li>
+<li>Suggest Aliases now offers initials for companies, banks, suppliers and trusts, such as EPB and E.P.B. for Example Private Bank. A name or alias of two to four capital letters is replaced only where it’s written in capitals.</li>
+<li>The Settings page is shorter. Scans &amp; OCR is now part of File formats: Edit… lists the formats, then Read text from scans, the image formats and Tokenise scanned text automatically.</li>
+<li>Toucan now always unlocks with Touch ID, or with your Mac’s password on a Mac without Touch ID. A Mac that had it switched off switches it on by itself the first time this version opens. Auto-lock after is still in Settings › General.</li>
+<li>Use global rules has gone. Each pattern still has its own switch under Names › Patterns, and a Mac that had global rules switched off switches them back on.</li>
+<li>Column rules now offers Off or Suggest.</li>
+<li>Show in menu bar has gone: Toucan’s icon is always in the menu bar. Theme has gone too: Toucan, the Drop bar and Reveal follow your Mac’s light or dark appearance.</li>
+<li>Reveal always shows a token’s value beside the pointer.</li>
+<li>Categories, and Positions and relationships, have moved from the Settings page to where you use them. Edit Categories… and Edit Positions &amp; Relationships… are at the end of Dictionary’s type menu, Structure’s Add and Link menus, and the category, position and relationship menus in a name’s editor. From the editor, it opens again on the same name when you press Done.</li>
+<li>Global rules is no longer a page of its own. Patterns and column rules are under Settings › Names, and File formats is on the Settings page.</li>
+<li>Each client’s Recordings page now uses the whole window: one list of every recording, newest first, with when it was recorded, how long it is, how many words its transcript has and where it stands. All, To check, Tokenised and Other narrow the list, and the search finds a date or a file name. Start Recording… is on the page, beside the Record and transcribe switch.</li>
+<li>Under a recording, the transcript now has two views. Transcript is what was said, with word fixes applied and every name Toucan will replace tinted green. Tokenised is exactly what Claude reads once it’s checked and tokenised, so a name that would slip through stands out.</li>
+<li>To fix something in a transcript, select the words and press Command-Shift-R. A misheard name becomes an alias of that person, and Toucan suggests who it sounds like: it’s then tokenised as them in every file and restored as their name. Any other word becomes a Fix for this client, or a Global Fix for every client.</li>
+<li>Transcript corrections now live in each client’s Dictionary: the client’s own as Fixes, the ones for every client as Global Fixes. If a client has name corrections from before, a line at the top of its Dictionary offers Review…, which turns them into aliases in one go. Aliases heard in a recording show a green dot.</li>
+<li>Changes you make by hand to a transcript now wait at the top of the client’s Dictionary, with the same choices: alias of a name, Fix, Global Fix or Ignore.</li>
+<li>Global Keep has moved to Dictionary. Add… › Add to Global Keep… adds a word for every client, Edit Global Keep as List… is in the ⋯ menu, and Move to Global Keep… on one of a client’s Keep words moves it there.</li>
+<li>Dictionary’s filters are now Replace, Keep, Fixes and All, with a menu beside them for this client’s, the firm’s or both.</li>
+<li>Transcripts can now be made with Parakeet, NVIDIA’s speech model, which is often better with names. In Settings › Recording, Transcription has Download Parakeet… (about 570 MB, from Hugging Face, kept on your Mac and checked file by file before it’s used). Toucan then prepares it, which takes a minute or two, and asks whether to use it. Once it’s downloaded, choose Apple or Parakeet there; Parakeet is given the client’s names as hints and runs on your Mac. If it can’t run, Apple’s words are kept and the row says why. Apple stays the default, and Delete Parakeet… frees the space.</li>
+<li>With Parakeet downloaded, each recording’s Words column says which model made its transcript, and its ⋯ menu has Transcribe Again with the other one, which makes the transcript afresh and holds it for checking again.</li>
+<li>Recording’s settings are back on the Settings page, under Recording. Each client’s Recordings page keeps the Record and transcribe switch and Start Recording…, with a Recording Settings… link.</li>
+<li>Show live transcript has gone. While you record, the Drop bar now shows four small red bars that move as people speak, so you can see the microphone is hearing them, with no words on screen.</li>
+<li>Only when unsure below has gone from Settings; it stays at 60%. Where global fixes are kept is now shown on Dictionary when Fixes are showing.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Circle26/toucan-releases/releases/download/v1.0.31/Toucan-1.0.31.zip" length="49535891" type="application/octet-stream" sparkle:edSignature="ETSN+lItowPu0odZ2VBwHOwjlX8uXTlbc3qda2IncS74LaWJTKkaDlSwDRDzgk2qA3O6Q7Ck1MNy+h24btpXBA=="/>
+        </item>
+        <item>
             <title>1.0.30</title>
             <pubDate>Thu, 26 Nov 2026 14:56:32 +0000</pubDate>
             <sparkle:version>631</sparkle:version>
@@ -37,24 +84,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/Circle26/toucan-releases/releases/download/v1.0.29/Toucan-1.0.29.zip" length="28456155" type="application/octet-stream" sparkle:edSignature="mbbppX0k83PWsLGBcCAfpR28D7tfEuJj9L3axC9zbOu6K/HymM60N0R/sj5GwKGDnzhqtTxUIYbaA9B/iaRHAg=="/>
         </item>
-        <item>
-            <title>1.0.28</title>
-            <pubDate>Wed, 25 Nov 2026 14:15:22 +0000</pubDate>
-            <sparkle:version>629</sparkle:version>
-            <sparkle:shortVersionString>1.0.28</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Toucan 1.0.28</h2>
-<ul>
-<li>Emails from a client’s shared mailbox are now saved in folders named as in Outlook, such as Email/Inbox, Email/Inbox/Tax and Email/Sent Items, so Claude can see where each one came from. A name Toucan already knows in a folder’s name, such as a client’s name or an email address, is replaced by its token. Emails fetched before stay where they are.</li>
-<li>In a mailbox’s settings, Every folder now means the whole mailbox, Sent Items and Archive included, and Choose… lists all of its folders. Deleted Items, Junk Email, Drafts and Outbox are never read. A client already on Every folder fetches its other folders back to its start date the first time it checks, in batches of 50. Every Mac that fetches a shared client’s mailbox needs this version.</li>
-<li>Claude Desktop can now list just one folder of a client’s files, or only the files since a given day, so asking about “today’s emails” or “the Tax folder” is quicker for a client with many files. If Claude doesn’t seem to use it, choose Install Again… on Settings › Extensions.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/Circle26/toucan-releases/releases/download/v1.0.28/Toucan-1.0.28.zip" length="28452577" type="application/octet-stream" sparkle:edSignature="J+4Dh3gzmM5Mxof2URCDVhYeBS6uHnBvy0wRX96H7DPIBku5uG2y1Y8ml6wxH29se7YQlwIxeEfTWrhGzGo3DA=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: eVM0dShFVDruPJsoWizdE0DMVuB2p4OgWSvqhE5VhJm8Qk56HurhzVLJ0COBNMHs838yjrnKTlBQFL/2CnOgCA==
-length: 5336
+edSignature: iQkebjuXG2DIJyuUHi9q2FPFsd9c3ElNhnh7d6178Ell6TeyLtJkpKCkdBrOYMO1TeEa9kAAq0QhLkg2BJ1JAA==
+length: 13286
 -->
