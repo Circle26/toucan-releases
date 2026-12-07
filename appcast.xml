@@ -6,6 +6,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Toucan</title>
         <item>
+            <title>1.0.32</title>
+            <pubDate>Mon, 07 Dec 2026 16:58:42 +0000</pubDate>
+            <sparkle:version>633</sparkle:version>
+            <sparkle:shortVersionString>1.0.32</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Toucan 1.0.32</h2>
+<p>Update every Mac to this version before anyone adds a name in the new Client category. After updating, a Mac with recording on downloads Parakeet by itself (about 570 MB).</p>
+<ul>
+<li>The Stream now shows only what needs you, and every card that needs you has one blue button that sorts it out: Check… for a held file or transcript, Explain… for a file the leak check blocked, Allow pdf or Turn On Scans for a file blocked by a setting, and Done for a file Toucan can never tokenise, such as one with macros. Everything else is in each card’s ⋯ menu.</li>
+<li>Each held file has its own card, and Check All… under Needs you takes them all, transcripts included. Recordings show in the Stream with their length, words and status, and clicking one opens its transcript.</li>
+<li>Explain… on a blocked file shows where each value was found and a fix where one works. If the file no longer blocks, Toucan tokenises it again there and opens its check if it’s held.</li>
+<li>Tokenise in a Check window reads the copy with Apple’s model before writing it, whatever the mode, and shows anything it finds in the same window. Ignore leaves a word as it is in that file only.</li>
+<li>Add on a row of a Check window saves that row’s choice straight away, without tokenising.</li>
+<li>Transcription picks the best model by itself: Parakeet once it’s downloaded, Apple’s otherwise or if Parakeet fails. A recording’s row shows how far transcribing has got.</li>
+<li>A recording’s time comes from its file name, not when OneDrive brought it to this Mac. Recordings OneDrive hasn’t uploaded, and a team client’s Originals outside the Clients folder, are flagged with what to do.</li>
+<li>A new Client category for the client’s own name as said or written, such as “the Smith family”. It’s tokenised as any name and kept off the map.</li>
+<li>Tokenised copies a rebuild can’t make from their original are updated from themselves, and the Stream lists any that are left, each with Bin or Done.</li>
+<li>Check Existing Copies… reads every tokenised file Claude can read, with progress and Stop, and the Tokenised list shows when each copy was checked and what was found.</li>
+<li>A pattern split across a line break, such as a phone or NI number, is now tokenised, so files no longer block for it.</li>
+<li>Overview is a full-width page, and every switch is smaller.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Circle26/toucan-releases/releases/download/v1.0.32/Toucan-1.0.32.zip" length="50776810" type="application/octet-stream" sparkle:edSignature="mLjCFSOzqZOY0QRNyhyemnNtUtPFKno+6asBTe8tLqxP/jMlQsUX/mGGD6s1kPVMmzitHUPmlg5247pbPmH0Aw=="/>
+        </item>
+        <item>
             <title>1.0.31</title>
             <pubDate>Thu, 03 Dec 2026 22:12:58 +0000</pubDate>
             <sparkle:version>632</sparkle:version>
@@ -69,24 +94,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/Circle26/toucan-releases/releases/download/v1.0.30/Toucan-1.0.30.zip" length="28568272" type="application/octet-stream" sparkle:edSignature="6Nb2Oq1Eib8dk14zQzEC8W+Zby93F+4hds82qvd4EnHOtOkhD5a7lHpHspSKiNssvyyqalBYIkdd0jQwRUu6AA=="/>
         </item>
-        <item>
-            <title>1.0.29</title>
-            <pubDate>Wed, 25 Nov 2026 17:25:24 +0000</pubDate>
-            <sparkle:version>630</sparkle:version>
-            <sparkle:shortVersionString>1.0.29</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Toucan 1.0.29</h2>
-<ul>
-<li>On a team, the Toucan icon in the menu bar now shows a small circle: a green tick while you’re up to date with the team, blue arrows turning while it syncs, and an orange “!” while you’re offline or it can’t sync.</li>
-<li>In the menu, Protection is now a switch beside Toucan at the top, with what it’s doing written under it, and the other rows line up with it.</li>
-<li>Open Toucan is now at the top of the menu and Quit Toucan at the bottom, so one isn’t chosen for the other. While Toucan is recording, tokenising or catching up with the team, Quit asks first.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/Circle26/toucan-releases/releases/download/v1.0.29/Toucan-1.0.29.zip" length="28456155" type="application/octet-stream" sparkle:edSignature="mbbppX0k83PWsLGBcCAfpR28D7tfEuJj9L3axC9zbOu6K/HymM60N0R/sj5GwKGDnzhqtTxUIYbaA9B/iaRHAg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: iQkebjuXG2DIJyuUHi9q2FPFsd9c3ElNhnh7d6178Ell6TeyLtJkpKCkdBrOYMO1TeEa9kAAq0QhLkg2BJ1JAA==
-length: 13286
+edSignature: WK4M60BILSRzvQqTBwTR+GGBsZbUtf3UOkEFDoARGTdgQZqx0/vRJVwCKjBAjuYlwvfg2AVFzhunPgfw4YICAg==
+length: 15092
 -->
