@@ -6,6 +6,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Toucan</title>
         <item>
+            <title>1.0.33</title>
+            <pubDate>Wed, 09 Dec 2026 00:47:38 +0000</pubDate>
+            <sparkle:version>634</sparkle:version>
+            <sparkle:shortVersionString>1.0.33</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Toucan 1.0.33</h2>
+<p>After updating, each Mac downloads Toucan’s name model by itself (about 1 GB). New files wait in Originals until it’s ready, and To Do says why. The name model needs macOS 15 or later: on an older Mac, files wait until macOS is updated. Macs can update in any order.</p>
+<ul>
+<li>Toucan now finds names a client’s list doesn’t hold with its own name model, run on this Mac, with far fewer false alarms than before. It reads files arriving in Originals, the Check windows, Scan All, Seed and transcripts. The client’s list, the patterns and the leak check work as before.</li>
+<li>Toucan no longer guesses that every phrase in capitals is a name, so headings and titles stop turning up in Check.</li>
+<li>Settings › Names shows the name model’s download, with Try Again if it stops.</li>
+<li>If a word that isn’t a name keeps being flagged, such as “Nephew”, add it to Global Keep in Dictionary and it won’t be flagged again for any client.</li>
+<li>Checking a long transcript is much faster.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Circle26/toucan-releases/releases/download/v1.0.33/Toucan-1.0.33.zip" length="51571148" type="application/octet-stream" sparkle:edSignature="C9aL2Pic+9Q35EQMl8bxR/2+8zQjSqQqmBum7/EuNsqw5C7mjNfV4rkhx/DO/f2RoQeQYclnk1AbZeOhXJBSAQ=="/>
+        </item>
+        <item>
             <title>1.0.32</title>
             <pubDate>Mon, 07 Dec 2026 16:58:42 +0000</pubDate>
             <sparkle:version>633</sparkle:version>
@@ -77,26 +95,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/Circle26/toucan-releases/releases/download/v1.0.31/Toucan-1.0.31.zip" length="49535891" type="application/octet-stream" sparkle:edSignature="ETSN+lItowPu0odZ2VBwHOwjlX8uXTlbc3qda2IncS74LaWJTKkaDlSwDRDzgk2qA3O6Q7Ck1MNy+h24btpXBA=="/>
         </item>
-        <item>
-            <title>1.0.30</title>
-            <pubDate>Thu, 26 Nov 2026 14:56:32 +0000</pubDate>
-            <sparkle:version>631</sparkle:version>
-            <sparkle:shortVersionString>1.0.30</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Toucan 1.0.30</h2>
-<ul>
-<li>Names in an email’s From, To and Cc lines are now checked. A name Toucan doesn’t know, such as “Example, Jane” or “Jane” on its own, holds the email for checking, so it can be added as an alias or a new person before the email is tokenised. The same goes for those lines quoted in a reply or a forwarded email.</li>
-<li>Emails tokenised before this version may still have such names in their To and Cc lines. Each client with any has a row on To Do saying how many; use Tokenise All Again… on Originals, then delete the older copies in Tokenised, and choose Done.</li>
-<li>Suggest Aliases now offers the forms used in email addresses, such as jane.example, j.example and janeexample, and “Example Jane” as well as “Example, Jane”. It no longer suggests a surname on its own, which would match everyone in the family.</li>
-<li>On the map in Structure, a + beside each lane’s ⋯ and + New item at its foot add a new item to that lane. Opening an item with its arrow now selects it.</li>
-<li>The lane names above the map show how many items each lane holds, and no longer squash together when Show All appears.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/Circle26/toucan-releases/releases/download/v1.0.30/Toucan-1.0.30.zip" length="28568272" type="application/octet-stream" sparkle:edSignature="6Nb2Oq1Eib8dk14zQzEC8W+Zby93F+4hds82qvd4EnHOtOkhD5a7lHpHspSKiNssvyyqalBYIkdd0jQwRUu6AA=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: WK4M60BILSRzvQqTBwTR+GGBsZbUtf3UOkEFDoARGTdgQZqx0/vRJVwCKjBAjuYlwvfg2AVFzhunPgfw4YICAg==
-length: 15092
+edSignature: QSb0svEndOukGe2AOf878/u/xgKo7pG+/QbFmj1KwCoP6uDx0nTVZsEbzHjeimDg9zjgF7T2hZj76pZFC6ALAA==
+length: 14967
 -->
