@@ -6,6 +6,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Toucan</title>
         <item>
+            <title>1.0.35</title>
+            <pubDate>Wed, 16 Dec 2026 15:47:48 +0000</pubDate>
+            <sparkle:version>636</sparkle:version>
+            <sparkle:shortVersionString>1.0.35</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Toucan 1.0.35</h2>
+<p>Every Mac should update. Apple’s copy check is gone, and a Mac still on an older version would keep holding back copies under the team’s old Gate or Monitor setting. Any copies it held back go to the Bin once, and their files show on the Stream so you can choose their names.</p>
+<ul>
+<li>Toucan now does the steps for you. Every client’s Originals folder is watched, new files are tokenised as they arrive, and when Toucan opens or unlocks it picks up any files added in the meantime. A line on the Stream says what it’s doing, with Pause and Resume.</li>
+<li>If Toucan can’t decide about a name, it asks you on the Stream, once for each name, however many files it’s in. Your answer is saved straight away, and every file that was waiting on it carries on by itself. Scan All, Check… and the other buttons are still in the ⋯ menus if you need them.</li>
+<li>The Stream shows one number: questions to answer, files that need you, or Up to date. Under it are four cards: Originals, Dictionary, Tokenised and Restored. The sidebar and the client menu show an orange dot when a client needs you, and To Do is now called Needs you everywhere.</li>
+<li>Toucan now relies on Dictionary and its name model, without Apple’s copy check. The scan also finds house names without a number, names in capitals joined by dots, Swiss AHV and Canadian SIN numbers, and two words that sound like a name found elsewhere in the same file.</li>
+<li>In the Check window, select several rows, such as an address split over lines, and choose Merge… to make them one entry. In Dictionary, you can merge several entries into one.</li>
+<li>In a transcript’s check, play the recording from where each flagged word was said. Ordinary words the speech engine was unsure of are no longer asked about.</li>
+<li>Fewer emails and calendar invites are stopped by the leak check by mistake.</li>
+<li>When a copy couldn’t be updated, its row now says why, and a file that couldn’t be tokenised offers Explain….</li>
+<li>Auto-lock can be set to Never.</li>
+<li>Fewer freezes while you answer questions and while files are being tokenised.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Circle26/toucan-releases/releases/download/v1.0.35/Toucan-1.0.35.zip" length="55049698" type="application/octet-stream" sparkle:edSignature="wIen0PMKFrtDn/uaYjU1g7I2OdHE8ZclDUupqCAHEIgFBtKhYnQvU90epiNPVct/Wleg5ArmLi3Sxl5VjrR6Aw=="/>
+        </item>
+        <item>
             <title>1.0.34</title>
             <pubDate>Tue, 15 Dec 2026 09:49:34 +0000</pubDate>
             <sparkle:version>635</sparkle:version>
@@ -47,34 +70,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/Circle26/toucan-releases/releases/download/v1.0.33/Toucan-1.0.33.zip" length="51571148" type="application/octet-stream" sparkle:edSignature="C9aL2Pic+9Q35EQMl8bxR/2+8zQjSqQqmBum7/EuNsqw5C7mjNfV4rkhx/DO/f2RoQeQYclnk1AbZeOhXJBSAQ=="/>
         </item>
-        <item>
-            <title>1.0.32</title>
-            <pubDate>Mon, 07 Dec 2026 16:58:42 +0000</pubDate>
-            <sparkle:version>633</sparkle:version>
-            <sparkle:shortVersionString>1.0.32</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Toucan 1.0.32</h2>
-<p>Update every Mac to this version before anyone adds a name in the new Client category. After updating, a Mac with recording on downloads Parakeet by itself (about 570 MB).</p>
-<ul>
-<li>The Stream now shows only what needs you, and every card that needs you has one blue button that sorts it out: Check… for a held file or transcript, Explain… for a file the leak check blocked, Allow pdf or Turn On Scans for a file blocked by a setting, and Done for a file Toucan can never tokenise, such as one with macros. Everything else is in each card’s ⋯ menu.</li>
-<li>Each held file has its own card, and Check All… under Needs you takes them all, transcripts included. Recordings show in the Stream with their length, words and status, and clicking one opens its transcript.</li>
-<li>Explain… on a blocked file shows where each value was found and a fix where one works. If the file no longer blocks, Toucan tokenises it again there and opens its check if it’s held.</li>
-<li>Tokenise in a Check window reads the copy with Apple’s model before writing it, whatever the mode, and shows anything it finds in the same window. Ignore leaves a word as it is in that file only.</li>
-<li>Add on a row of a Check window saves that row’s choice straight away, without tokenising.</li>
-<li>Transcription picks the best model by itself: Parakeet once it’s downloaded, Apple’s otherwise or if Parakeet fails. A recording’s row shows how far transcribing has got.</li>
-<li>A recording’s time comes from its file name, not when OneDrive brought it to this Mac. Recordings OneDrive hasn’t uploaded, and a team client’s Originals outside the Clients folder, are flagged with what to do.</li>
-<li>A new Client category for the client’s own name as said or written, such as “the Smith family”. It’s tokenised as any name and kept off the map.</li>
-<li>Tokenised copies a rebuild can’t make from their original are updated from themselves, and the Stream lists any that are left, each with Bin or Done.</li>
-<li>Check Existing Copies… reads every tokenised file Claude can read, with progress and Stop, and the Tokenised list shows when each copy was checked and what was found.</li>
-<li>A pattern split across a line break, such as a phone or NI number, is now tokenised, so files no longer block for it.</li>
-<li>Overview is a full-width page, and every switch is smaller.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/Circle26/toucan-releases/releases/download/v1.0.32/Toucan-1.0.32.zip" length="50776810" type="application/octet-stream" sparkle:edSignature="mLjCFSOzqZOY0QRNyhyemnNtUtPFKno+6asBTe8tLqxP/jMlQsUX/mGGD6s1kPVMmzitHUPmlg5247pbPmH0Aw=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: Sxz/enWkqPMjNBZJ3/J+eq0KnUfbFTL66DsauQNoz342LKzOXHJQaoCAjC+n9khx5J3yxR1CtkywqrKWIp7hAQ==
-length: 7764
+edSignature: Jm3Z7MXsKKl1Jgm6PN9YcZhJaTKNmG+uNB1rDygnsHfVi1aqbA4c2Y8GvqHPVh2ywHC8JuOs4tg9NXdunWETAg==
+length: 7502
 -->
